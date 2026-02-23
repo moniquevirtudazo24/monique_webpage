@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtudazo Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="Script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Virtudazo</h1>
+            <nav>
+                <ul id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="menuBtn">&#9776;</button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="section hero">
+        <div class="container">
+            <img src="profile/Virtudazo.jpg" alt="Profile" class="profile">
+            <h2>Welcome to My Portfolio</h2>
+            <p>I create clean and modern designs using Figma to make easy and beautiful user experiences.</p>
+            <button onclick="scrollToSection('projects')" class="btn">View My Work</button>
+        </div>
+    </section>
+
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Virtudazo, an IT student learning how to design in Figma. 
+                    I enjoy turning ideas into simple and clean designs that people can easily use. 
+                        I’m always practicing and learning new things to improve my design skills.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="card">
+                    <h3>Project One</h3>
+                    <p>This is a clean and fresh fashion design I made in Figma.
+                        I wanted to create a calm and natural look using soft green colors.
+                        The style is simple but stylish, perfect for everyday clothes.
+                        I focused on making it easy to use and nice to look at.
+                            This design shows how simple colors and layouts can make a big difference.</p>
+                    <img src="projectfolder/Project1.png" alt="Clean and Modern Fashion UI Design" style="width: 171px; height:auto;">
+                </div>
+                <div class="card">
+                    <h3>Project Two</h3>
+                    <p>This image shows a financial dashboard designed for a digital payment system called MonekPay. 
+                        It gives a clear view of important details like income trends, weekly transactions, payment success rates, and any issues that may have happened. 
+                        Different charts such as bar graphs and circle charts are used to make the data easy to understand. 
+                        The layout is clean and well-arranged with a side menu for simple navigation, allowing administrators to quickly check performance, track system activity, and make better business decisions.</p>
+                    <img src="projectfolder/Project2.png" alt="MonekPay Financial Performance & Payment Analytics Dashboard" style="width: 100%;; height:auto;">
+                </div>
+                <div class="card">
+                    <h3>Project Three</h3>
+                    <p>This image shows a dashboard for the GoodFood restaurant that displays total income, number of orders, customer ratings, and the most ordered food items using simple charts, helping the manager easily understand the restaurant’s performance and make better decisions.</p>
+                    <img src="projectfolder/Project3.png" alt="Project Three Screenshot" style="width:100%; height:auto;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <p id="formMessage"></p>
+        </div>
+    </section>
+
+    <div class="social-links">
+    <a href="https://www.facebook.com/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmbot?mibextid=wwXIfr&rdid=0OACZt1BrKese2AE&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AmsofyPsX%2F%3Fmibextid%3DwwXIfr#" target="_blank">
+        <img src="Social Media/Facebook.png" alt="Facebook" width="40" height="40">
+    </a>
+
+    <a href="https://www.instagram.com/moni.monique24?igsh=cTlvcWlwYjFydTJw&utm_source=qr" target="_blank">
+        <img src="social media/instagram.png" alt="Instagram" width="40" height="40">
+    </a>
+
+    <a href="https://github.com/moniquevirtudazo24?tab=repositories" target="_blank">
+        <img src="Social Media/Github.png" alt="GitHub" width="40" height="40" >
+    </a>
+
+    <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox">
+        <img src="Social Media/Gmail.png" alt="Gmail" width="40" height="40">
+    </a>
+</div>
+
+    <br>
+
+    <footer>
+        <p>Virtudazo Portfolio Activity</p>
+    </footer>
+
+</body>
+</html>
